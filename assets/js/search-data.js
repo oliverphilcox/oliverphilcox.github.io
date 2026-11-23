@@ -75,6 +75,13 @@ ninja.data = [{
       handler: () => {
         window.open("https://github.com/oliverphilcox/HIPSTER", "_blank");
       },
+    },{id: "project-class-pt",
+      title: "CLASS-PT",
+      description: "Nonlinear perturbation theory extension of the Boltzmann code CLASS",
+      section: "Projects",
+      handler: () => {
+        window.open("https://github.com/Michalychforever/CLASS-PT", "_blank");
+      },
     },{id: "project-rascalc",
       title: "RascalC",
       description: "RascalC: A Fast Code for Galaxy Covariance Matrix Estimation",
@@ -95,13 +102,6 @@ ninja.data = [{
       section: "Projects",
       handler: () => {
         window.open("https://github.com/oliverphilcox/UnequalTime", "_blank");
-      },
-    },{id: "project-class-pt",
-      title: "CLASS-PT",
-      description: "Nonlinear perturbation theory extension of the Boltzmann code CLASS",
-      section: "Projects",
-      handler: () => {
-        window.open("https://github.com/Michalychforever/CLASS-PT", "_blank");
       },
     },{id: "project-polybin3d",
       title: "PolyBin3D",
